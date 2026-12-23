@@ -2,8 +2,8 @@ export const profil = {
     nom: 'Ofélia',
     titre: 'Développeuse full-stack',
     intro: 'Étudiante en informatique à Madagascar, je construis des applications web et mobiles, de l’API à l’interface.',
-    email: 'rajaomahandryofelia.com',
-    github: 'https://github.com/votre-pseudo',
+    email: 'rajaomahandryofelia@gmail.com',
+    github: 'https://github.com/rajaomahandryofelia',
   }
   
   export const projets = [
